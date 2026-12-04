@@ -49,7 +49,7 @@ function ProductPage() {
           <div className="mt-6 flex items-center gap-3">
             <div className="inline-flex h-11 items-center rounded-full border border-ink">
               <button type="button" className="size-10" aria-label="Decrease" onClick={() => setQty((value) => Math.max(1, value - 1))}>
-                \u2212
+                −
               </button>
               <span className="w-6 text-center text-sm">{qty}</span>
               <button type="button" className="size-10" aria-label="Increase" onClick={() => setQty((value) => Math.min(20, value + 1))}>
